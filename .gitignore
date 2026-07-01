@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Окружение и секреты
+.env
+
+# Данные (БД создаётся локально)
+data/
+*.db
+*.sqlite
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
